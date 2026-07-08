@@ -1,0 +1,2 @@
+# ORTAKNOKTA
+ortaknokta girişimcilik platformu
